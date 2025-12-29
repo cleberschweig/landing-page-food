@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/style/style.css">
+    <link rel="stylesheet" href="src/style/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="src/style/home.css">
+    <link rel="stylesheet" href="src/style/menu.css">
+    <link rel="stylesheet" href="src/style/testimonials.css">
+    <link rel="stylesheet" href="src/style/footers.css">
+    <script src="<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>"></script>
+    <script src="<script src="https://unpkg.com/scrollreveal"></script>"></script>
+    <title>Landing page</title>
+</head>
+<body>
+    <header>
+        <nav id="navbar">
+            <i class="fa-solid fa-burger" id="nav_logo">Food</i>
+            
+            <ul id="nav_list">
+                <li class="nav_item active">
+                    <a href="#home">Inicio</a>
+                </li>
+                <li class="nav_item">
+                    <a href="#menu">Cardapio</a>
+                </li>
+                <li class="nav_item">
+                <a href="#testimonials">Avaliações</a>
+                </li>
+            </ul>
+
+            <button class="btn_default">
+                Peça aqui
+            </button>
+            <button id="mobile_btn">
+                <i class="fa_solid fa_bars"></i>
+            </button>
+        </nav>
+
+        <div id="mobile-menu">
+            <ul id="mobile_nav_list">
+                <li class="nav-item">
+                <a href="#home"></a>
+            </ul>
+            <ul id="nav_list">
+                <li class="nav-item">
+                <a href="#menu"></a>
+            </ul>
+            <ul id="nav_list">
+                <li class="nav-item">
+                <a href="#testimonials"></a>
+                </li>
+            </ul>
+
+            <button class="btn-default">
+                Peça aqui
+            </button>
+        </div>
+    </header>
+
+    <main id="content">
+        <section id="Home">
+            <div class="shape"></div>
+            <div id="cta">
+                    <h1 class="title">
+                        o sabor vai até voçê
+                        <span>voçê</span>
+                    </h1>
+
+                    <p class="description">
+                        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Totam fuga assumenda blanditiis unde repellat inventore consequuntur culpa ducimus quaerat eum esse ratione ullam sequi amet, obcaecati enim adipisci ipsam dolorum?
+                    </p>
+
+                    <div id="cta_buttons">
+                        <a href="#" class="btn-default">
+                            Ver cardapio
+                        </a>
+
+                        <a href="tel:+55551965678970" id="phone_button">
+                            <button class="btn-default">
+                                <i class="fa-solid fa-phone"></i>
+                            </button>
+                             (51) 93454-4576
+                        </a>
+                   </div>
+
+                   <div class="social-midial-buttons">
+                    <a href="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                     <a href="">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                     <a href="">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                   </div>
+                </div>
+
+                <div id="banner">
+                    <img src="image/prato 4.jpg" alt="">
+
+            </div>
+        </section>
+        <section id="menu">
+            <h2 class="section-title">Cardapio</h2>
+            <h3 class="section-subtitle">Nossos pratos especiais</h3>
+
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="image/nova foto1.jpg"class ="dish-image" alt="">
+                    <h3 class="dish-title">
+                        Lorem ipsum
+                    </h3>
+
+                    <span class="dish-description">
+                        lorem ipsum
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(500+Avaliações)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$20.00</h4> 
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="image/nova foto2.webp"class ="dish-image" alt="">
+                    <h3 class="dish-title">
+                        Lorem ipsum
+                    </h3>
+
+                    <span class="dish-description">
+                        lorem ipsum
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(500+Avaliações)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$20.00</h4> 
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="image/dish 3.jpeg"class ="dish-image" alt="">
+                    <h3 class="dish-title">
+                        Lorem ipsum
+                    </h3>
+
+                    <span class="dish-description">
+                        lorem ipsum
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(500+Avaliações)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$20.00</h4> 
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div id="dishes">
+                <div class="dish">
+                    <div class="dish-heart">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <img src="image/nova imagem 3.webp"class ="dish-image" alt="">
+                    <h3 class="dish-title">
+                        Lorem ipsum
+                    </h3>
+
+                    <span class="dish-description">
+                        lorem ipsum
+                    </span>
+                    <div class="dish-rate">
+                        <i class="fa-solid fa-star"></i>
+                         <i class="fa-solid fa-star"></i>
+                          <i class="fa-solid fa-star"></i>
+                           <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span>(500+Avaliações)</span>
+                    </div>
+                    <div class="dish-price">
+                        <h4>R$20.00</h4> 
+                        <button class="btn-default">
+                            <i class="fa-solid fa-basket-shopping"></i>
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <img src="image/chefe projeto.jpeg" id="testimonial-chef">
+            <div id="testimonials_coment">
+                <h2 class="section-title">Depoimentos</h2>
+                <h3 class="section-subtitle">O que os clientes falam sobre nós</h3>
+                <div id="feedbacks">
+                    <div class="feedback">
+                        <img src="image/John_Travolta_1997.jpg" class="feedback-avatar" alt="">
+                        <div class="feedback-content">
+                            <p>
+                                John_Travolta
+                                <span>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </span>
+                            </p>
+                            <p>
+                                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque, alias. Ipsum totam repudiandae veritatis natus aspernatur aliquam voluptates, debitis laborum consequatur sed, modi asperiores accusantium recusandae facere magnam ducimus numquam.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-default">
+                    ver mais avliaçoes 
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div id="footer_itens ">
+            <span id="copyright">
+                %copy 2026 cleber s 
+            </span>
+
+        </div>
+
+    </footer>
+    <script src="src/style/javascript/script.js"></script>
+    
+</body>
+</html>
